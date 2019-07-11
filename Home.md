@@ -1,7 +1,9 @@
+**Terms of Service**
 
-Terms of Service
-Last Updated: July 15th 2019
+_Last Updated: July 15th 2019_
+
 Thank you for using this translate app. 
+
 By using this translate app, you agree to be bound by these Terms. If you don't agree to these Terms, do not use this translate app. If you are using this translate app on behalf of an organization (such as your employer), you are agreeing to these Terms for that organization, and are indicating that you have the authority to bind that organization to these Terms. In that case, "you" and "your" will refer to that organization.
 We may revise the Terms from time to time. Changes may be posted to our blog and within our Apps, so please check that regularly. The most current version will always be posted on our Terms page. By continuing to use this translate app after revisions become effective, you agree to be bound by the revised Terms. If you do not agree to the new Terms, please stop using this translate app.
 
